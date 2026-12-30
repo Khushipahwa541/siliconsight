@@ -1,0 +1,4 @@
+path_id,logic_depth,fanout,wire_mm,utilization,slew_ns,cap_ff,clock_ns,voltage,temp_c,via_count,cross_macro,corner
+sampleA,20,14,2.5,73,1.3,110,24,1.78,65,42,1,1
+sampleB,8,5,0.6,51,0.7,45,42,1.9,25,12,0,-1
+sampleC,16,9,1.2,65,1,70,30,1.8,45,23,0,0

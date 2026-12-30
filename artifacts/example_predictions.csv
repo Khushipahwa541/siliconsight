@@ -1,0 +1,4 @@
+path_id,model_version,risk_score,threshold,flagged,predicted_slack_ns
+sampleA,1.0.0,0.9999363414668241,0.12,True,-19.3823578683203
+sampleC,1.0.0,0.055241019325816224,0.12,False,7.062060811033401
+sampleB,1.0.0,7.906534282476915e-09,0.12,False,32.88865750680527

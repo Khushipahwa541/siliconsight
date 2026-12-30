@@ -1,0 +1,85 @@
+Validation AP: {'Prevalence baseline': 0.21111, 'Logistic regression': 0.9512, 'Gradient boosting': 0.94439}
+{
+  "selected": "Logistic regression",
+  "test": {
+    "Prevalence baseline": {
+      "auroc": 0.5,
+      "pr_auc": 0.19525862068965516,
+      "threshold": 0.1,
+      "precision": 0.19525862068965516,
+      "recall": 1.0,
+      "f1": 0.3267219617742517,
+      "f2": 0.5481606969990319,
+      "accuracy": 0.19525862068965516,
+      "brier": 0.1571991219008264,
+      "confusion": [
+        0,
+        3734,
+        0,
+        906
+      ]
+    },
+    "Logistic regression": {
+      "auroc": 0.9819893798529354,
+      "pr_auc": 0.936880400303624,
+      "threshold": 0.12,
+      "precision": 0.6994313566206336,
+      "recall": 0.9503311258278145,
+      "f1": 0.8058025269068788,
+      "f2": 0.8867147270854789,
+      "accuracy": 0.9105603448275862,
+      "brier": 0.042819108401528416,
+      "confusion": [
+        3364,
+        370,
+        45,
+        861
+      ]
+    },
+    "Gradient boosting": {
+      "auroc": 0.9822985725112946,
+      "pr_auc": 0.9359019477569277,
+      "threshold": 0.13,
+      "precision": 0.6770186335403726,
+      "recall": 0.9624724061810155,
+      "f1": 0.7948951686417502,
+      "f2": 0.8876221498371335,
+      "accuracy": 0.9030172413793104,
+      "brier": 0.043421453000910014,
+      "confusion": [
+        3318,
+        416,
+        34,
+        872
+      ]
+    }
+  },
+  "regression": {
+    "mae_ns": 2.6107874746393644,
+    "rmse_ns": 3.2892436751504075,
+    "r2": 0.9393697235600321,
+    "mean_baseline_mae_ns": 10.70735038777299
+  },
+  "dataset": {
+    "rows": 23040,
+    "designs": 144,
+    "prevalence": 0.20321180555555557,
+    "partitions": {
+      "train": {
+        "paths": 14080,
+        "designs": 88,
+        "prevalence": 0.2034090909090909
+      },
+      "validation": {
+        "paths": 4320,
+        "designs": 27,
+        "prevalence": 0.2111111111111111
+      },
+      "test": {
+        "paths": 4640,
+        "designs": 29,
+        "prevalence": 0.19525862068965516
+      }
+    }
+  }
+}
