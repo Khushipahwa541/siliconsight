@@ -1,0 +1,2 @@
+# Count source code separately from HTML demos and dashboards.
+*.html linguist-detectable=false
